@@ -7,3 +7,8 @@
 ---
 
 * [Über template72](Motivation) (DE)
+
+---
+
+* Test coverage: 85%
+* FindBugs: ? (planned)
