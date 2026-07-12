@@ -133,7 +133,7 @@ Usually you add your data to a DataMap. But overriding the DataMap class it coul
 
 ## Size
 
-`"{{size " + fieldname + "}}"`
+`"{{size" + SPACE + fieldname + "}}"`
 
 Use this syntax to output the size of a collection or map. This is since v1.1.0 a shortcut for:
 
