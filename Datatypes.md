@@ -4,6 +4,7 @@
 - [Condition](#condition) / IF command
 - [List](#list) / EACH command
 - [Map](#map)
+- [Size](#size)
 
 ## Placeholder
 
@@ -117,3 +118,24 @@ Use this syntax to output a field value with the given _fieldname_ of map _objec
 ### Advanced topic: Provide data just in time
 
 Usually you add your data to a DataMap. But overriding the DataMap class it could also deliver data just in time, e.g. for resource bundles. Create a prefix for those variables and then add a special handling. See test case test_lazy().
+
+## Size
+
+`"{{size " + fieldname + "}}"`
+
+Use this syntax to output the size of a collection or map. This is since v1.1.0 a shortcut for:
+
+```
+DataMap model = ...
+DataList list2 = model.list("list2");
+model.put("n", "" + list2.size()); // or better: model.putSize("n", list2);
+// in template: {{n}}
+```
+
+Now it's like this:
+
+```
+DataMap model = ...
+DataList list2 = model.list("list2");
+// in template: {{size list2}}
+```
