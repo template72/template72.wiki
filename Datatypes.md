@@ -67,13 +67,13 @@ END-IF must end the total IF block.
 
 `"{{if" + SPACE + listvar + "}}"`
 
-is true if _listvar_ is not empty. Since v1.1.0.
+is true if _listvar_ is not empty. _Since v1.1.0._
 
 ### Use with String
 
 `"{{if" + SPACE + field + "}}"`
 
-is true if field is not empty. Since v1.1.0.
+is true if _field_ is not empty. _Since v1.1.0._
 
 ## List
 
