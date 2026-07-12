@@ -63,6 +63,18 @@ ELSE must be used according to Java.
 
 END-IF must end the total IF block.
 
+### Use with list
+
+`"{{if" + SPACE + listvar + "}}"`
+
+is true if _listvar_ is not empty.
+
+### Use with String
+
+`"{{if" + SPACE + field + "}}"`
+
+is true if field is not empty.
+
 ## List
 
 Use a list to output many items.
